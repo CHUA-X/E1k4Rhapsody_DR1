@@ -1,0 +1,19 @@
+#
+# Load commands for the Pro1000 driver.
+#
+# No CALL entry. During bring-up this module carried a staged diagnostic
+# harness reached through CALL; that is settled now - driverLoader calls
+# +probe: and the driver runs as a proper IOEthernet instance.
+#
+WIRE
+START
+
+# DETACH: this server is intentionally NOT unloadable.
+# Once attached to the network stack, the kernel holds references to code
+# and data in this module. Unloading it would panic (NextDev docs: "When
+# the server is unloaded, no other part of the kernel can contain a
+# reference to any code or data contained within the loadable server").
+# This was observed in practice (2026-07-20). With DETACH present,
+# kern_loader rejects the unload request, so it fails cleanly instead.
+# Consequence: changing the driver requires a reboot to reload.
+DETACH

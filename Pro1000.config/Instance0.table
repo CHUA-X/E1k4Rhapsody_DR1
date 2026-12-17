@@ -1,0 +1,17 @@
+"DMA Channels" = "";
+"Memory Maps" = "";
+"Title" = "Intel 82545EM Gigabit Ethernet";
+"Version" = "1.0";
+"Auto Detect IDs" = "0x100F8086";
+"Server Name" = "Pro1000";
+"I/O Ports" = "";
+"Network Interface" = "AUTO";
+"Instance" = "0";
+"Class Names" = "Pro1000";
+"Share IRQ Levels" = "YES";
+"Bus Type" = "PCI";
+"Driver Version" = "Pro1000 1.0 (8254x family)";
+"Driver Name" = "Pro1000";
+"IRQ Levels" = "11";
+"Family" = "Network";
+"Location" = "Dev:1 Func:0 Bus:2";
